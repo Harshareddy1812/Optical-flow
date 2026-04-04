@@ -1,1 +1,1 @@
-https://colab.research.google.com/drive/1zWf3UpWtYWqVrefpMDzwnpVRd9RgnWOn?usp=sharing
+https://drive.google.com/file/d/1O3WdkSeY1wT0JoPTmdriW6TVH-4XO0jt/view?usp=drive_link
